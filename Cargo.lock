@@ -3094,8 +3094,8 @@ checksum = "7b2093cf4c8eb1e67749a6762251bc9cd836b6fc171623bd0a9d324d37af2417"
 
 [[package]]
 name = "tetron-proto"
-version = "0.15.9"
-source = "git+https://github.com/tetronos/tetron?tag=v0.15.9#3b779fb9eaa199ddbdaa507fdb27371531b7e466"
+version = "0.15.10"
+source = "git+https://github.com/tetronos/tetron?tag=v0.15.10#c3c1de82faa5ec65299cb8db0713dd8e9989a86f"
 dependencies = [
  "anyhow",
  "blake3",
